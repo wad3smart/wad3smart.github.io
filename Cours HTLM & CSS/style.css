@@ -1,0 +1,166 @@
+@font-face {
+    font-family: "url(img/Sans couture.ttf)";
+    src: url(./img/couture-bldit.otf);
+}
+
+body {
+    background: url(./img/FB_IMG_16914790055378149.jpg) center/cover;
+    /* VH= 100% de lla taille de l'ecrant */
+    min-height: 100vh;
+
+}
+
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    text-shadow: -5px 2px 5px;
+    /* la  taille de la police est en Rem */
+    font-size: 1.5rem;
+    color: green;
+    font-family: "url(d:/fonts/Caractère/100%Free/KOMTITA_.ttf)";
+}
+
+main {
+    min-height: 500px;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.76);
+    /* centrer une boite */
+    margin: 0 auto;
+    border: 2px solid rgba(0, 128, 0, 0.788);
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 0 20px 5px;
+    padding: 15px;
+
+}
+
+h2 {
+    margin: 0;
+}
+
+.floxbox,
+.grid,
+.absolute {
+    border: 2px solid skyblue;
+    border-radius: 10px;
+    padding: 20px;
+    margin: top 20px;
+    min-height: 150;
+}
+
+/* 
+Flexbox sert a répartir équitablement des éléments sur la page */
+
+.floxbox ul {
+    padding: 0;
+    /* displayflex pour mettre les élements en ligne */
+    display: flex;
+    /* justify-content pour centrer les cases */
+    justify-content: space-around;
+
+}
+
+.floxbox li {
+    list-style: none;
+    height: 160px;
+    width: 160px;
+    margin: 10px;
+    background: turquoise;
+    /* centrer un unique éiéimént verticalement et horizontalement */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+
+.grid img {
+    width: 80%;
+    margin-top: 20px;
+    display: block;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas:
+        "i1 i2"
+        "ta ta"
+        "vi bt ";
+}
+
+input,
+textarea {
+    margin: 5px;
+    border: 1px solid darkblue;
+    padding: 10px;
+    font-size: 1.1rem;
+    font-family: url(img/Sans couture.ttf);
+
+}
+
+textarea {
+    grid-area: ta;
+    height: 40px;
+    resize: none;
+}
+
+#btn-submit {
+    grid-area: bt;
+    cursor: pointer;
+    background: cyan;
+    transition: 0.2s;
+}
+
+#btn-submit:hover {
+    background: orange;
+    color: white;
+}
+
+/* ASOLUTE pour petit icone dans un coin */
+.absolute {
+    position: relative;
+}
+
+#circlel1 {
+    height: 80px;
+    width: 80px;
+    background: skyblue;
+    position: absolute;
+    border-radius: 150px;
+    top: 0;
+}
+
+#circle2 {
+    height: 40px;
+    width: 40px;
+    border-radius: 150px;
+    background: teal;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100px;
+}
+
+/* RESPONSIVE */
+
+.grid-container {
+    display: block;
+}
+
+.grid-container img {
+    width: 40px;
+}
+
+@media screen and (max-width: 650px) form {
+    grid-template-columns:1fr;
+    gril-template-rows: 1fr;
+    gril-template-areas:
+}
+
+}
